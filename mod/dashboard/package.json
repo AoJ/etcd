@@ -13,7 +13,7 @@
     "grunt-contrib-cssmin": "latest",
     "grunt-contrib-watch": "latest",
     "grunt-usemin": "latest",
-    "grunt-karma": "~0.8.0",
+    "grunt-karma": "~4.0.2",
     "karma-jasmine": "~0.1.5",
     "grunt-ngmin": "latest",
     "grunt-html2js": "latest",
